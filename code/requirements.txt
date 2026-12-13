@@ -1,0 +1,3 @@
+# Core deterministic + local Windows vision pipeline requires Python 3.14 standard library only.
+# Optional dependency (only needed if enabling --provider gemini --allow-paid-api):
+# google-genai>=1.0.0

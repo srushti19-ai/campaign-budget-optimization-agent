@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+**/.env
+dataset/
+node_modules/
+build/
+dist/
+output.csv
+log.txt
+code.zip
+codef.zip
+chat_transcript.zip
+agent-trace.zip
+
+# Generated challenge artifacts
+code/evaluation/traces/*.jsonl
+code/cache/
